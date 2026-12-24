@@ -26,7 +26,7 @@
       "status": "preview",
       "bytes": 232489,
       "sha256": "9e3d936e28b1d1a6a04cb7659b839a406ad865f9949a228500e0994dde212430",
-      "download_url": "downloads/Occult_All-in-One_v0.3.4-social-preview.zip",
+      "download_url": "Occult_All-in-One_v0.3.4-social-preview.zip",
       "notes": "Guild, social and creator refinements."
     },
     {
@@ -36,7 +36,7 @@
       "status": "preview",
       "bytes": 232391,
       "sha256": "22d158e53b5f1eb8218d1d41498ea445d121c5de91c4ddea24570171c2b5247d",
-      "download_url": "downloads/Occult_All-in-One_v0.3.4-website-preview.zip",
+      "download_url": "Occult_All-in-One_v0.3.4-website-preview.zip",
       "notes": "Creator website links and integration preview."
     },
     {
@@ -46,7 +46,7 @@
       "status": "preview",
       "bytes": 232357,
       "sha256": "7d0a0498dc24373fb9976d9f0412f013d8bd707290f7a19eede66801680073ba",
-      "download_url": "downloads/Occult_All-in-One_v0.3.4-creator-preview.zip",
+      "download_url": "Occult_All-in-One_v0.3.4-creator-preview.zip",
       "notes": "Creator section development preview."
     },
     {
@@ -56,7 +56,7 @@
       "status": "preview",
       "bytes": 233097,
       "sha256": "8d5ab660f09ac6a138348d4b72eef1a85e60a3f926eb6d4f4a26d81a400e1634",
-      "download_url": "downloads/Occult_All-in-One_v0.3.4-lfg-preview.zip",
+      "download_url": "Occult_All-in-One_v0.3.4-lfg-preview.zip",
       "notes": "Native group-finder results, filters and whisper preparation."
     },
     {
@@ -66,7 +66,7 @@
       "status": "alpha",
       "bytes": 200731,
       "sha256": "34ff0946ef22be931b6ec1d9e0bfc7fc19c46637a7a8d8c0764f19f41664d5ad",
-      "download_url": "downloads/Occult_All-in-One_v0.3.3-alpha.zip",
+      "download_url": "Occult_All-in-One_v0.3.3-alpha.zip",
       "notes": "Unified addon folder, account settings and utilities."
     },
     {
@@ -76,7 +76,7 @@
       "status": "alpha",
       "bytes": 196205,
       "sha256": "4f62921efa04bd603ecaa8230431a99bc81ae0c2178714625f69d0588ae2958d",
-      "download_url": "downloads/Occult_All-in-One_v0.3.2-alpha.zip",
+      "download_url": "Occult_All-in-One_v0.3.2-alpha.zip",
       "notes": "Diagnostics and compatibility refinements."
     },
     {
@@ -86,7 +86,7 @@
       "status": "alpha",
       "bytes": 192810,
       "sha256": "014bf1d93008ec4ad451ee1ba30c8b5e8797887bd59e62632748f5730bee94cf",
-      "download_url": "downloads/Occult_All-in-One_v0.3.1-alpha.zip",
+      "download_url": "Occult_All-in-One_v0.3.1-alpha.zip",
       "notes": "Compact UI and companion integration refinements."
     },
     {
@@ -96,7 +96,7 @@
       "status": "alpha",
       "bytes": 193046,
       "sha256": "f6427b8498ebb923a95e0c20c7669a712614d489187932d5501a97b5416384ac",
-      "download_url": "downloads/Occult_All-in-One_v0.3.0-alpha.zip",
+      "download_url": "Occult_All-in-One_v0.3.0-alpha.zip",
       "notes": "HUD, inventory and class utilities."
     },
     {
@@ -106,7 +106,7 @@
       "status": "alpha",
       "bytes": 23922,
       "sha256": "f7c7aaf17533dd0bfcbb9ffa12abc7ad2256d8058970be637597b9c0723b1842",
-      "download_url": "downloads/Occult_All-in-One_v0.2.0-alpha.zip",
+      "download_url": "Occult_All-in-One_v0.2.0-alpha.zip",
       "notes": "Early all-in-one expansion of the Warlock Companion."
     }
   ]
